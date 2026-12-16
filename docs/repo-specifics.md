@@ -239,8 +239,8 @@ Rook where it had fit Ceph.
   ruling.
 - **ceph:** Copilot, Cursor, IBM Bob, Claude, OpenAI, Gemini, and
   "unspecified"; a bare "Bob" is IBM Bob.
-- **rook:** the same families. An "opencode / GLM" disclosure stays
-  unspecified.
+- **rook:** the same families. An "opencode / GLM" disclosure and an
+  `Assisted-by: Muse` trailer stay unspecified.
 - **Where:** `data/tools.yaml` (`families`), `site/src/lib/colours.ts`
   (`FAMILY_LINES`, a colour, marker and dash for each family id).
 - **Found:** `check`, which fails on a counted disclosure that matches no
