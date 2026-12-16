@@ -76,9 +76,11 @@ families:
   - id: gemini
     name: Gemini
     patterns: ['gemini']
+  # "Assisted-by: Muse" names a tool with no family of its own here. It is on
+  # one pull request, whose description names Claude.
   - id: unspecified
     name: Unspecified
-    patterns: ['\bllms?\b', '\bai\b']
+    patterns: ['\bllms?\b', '\bai\b', '\bmuse\b']
 
 # Candidate lines judged not to be a disclosure, each matched exactly.
 ignore:
